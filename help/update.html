@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Updating BitFocus on Linux</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  code, pre { font-family: ui-monospace, monospace; }
+  pre { background: #f3f3f3; padding: 0.75rem; overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>Updating BitFocus on Linux</h1>
+
+<p>On Linux, BitFocus updates the way your other apps do: through your system's own updater. BitFocus never
+installs anything itself, and blocking keeps working whether or not you're on the newest version.</p>
+
+<h2>How updates arrive</h2>
+
+<p>The first time you install the BitFocus <code>.deb</code> or <code>.rpm</code>, it adds BitFocus's package
+repository and its signing key to your system, so you never have to type a repository line:</p>
+
+<ul>
+  <li>On Ubuntu, Debian and similar: <code>/etc/apt/sources.list.d/bitfocus.list</code>, pointing at
+    <code>https://bitfocus.app/apt</code>, with its key under <code>/usr/share/keyrings/</code>.</li>
+  <li>On Fedora and similar: <code>/etc/yum.repos.d/bitfocus.repo</code>, pointing at
+    <code>https://bitfocus.app/rpm</code>, with its key imported.</li>
+</ul>
+
+<p>From then on, new versions of BitFocus show up with your other updates.</p>
+
+<h2>Updating now</h2>
+
+<p>Open <strong>Software Updater</strong> (or your desktop's software app) and install the updates it offers.
+Or, in a terminal:</p>
+
+<p>On Ubuntu, Debian and similar:</p>
+<pre>sudo apt update
+sudo apt upgrade</pre>
+
+<p>On Fedora and similar:</p>
+<pre>sudo dnf upgrade</pre>
+
+<p>Then close and reopen the BitFocus app if it was open.</p>
+
+<h2>If you'd rather BitFocus didn't add a repository</h2>
+
+<p>If you manage your own repositories, put this line in <code>/etc/default/bitfocus</code> before you install
+BitFocus:</p>
+<pre>BITFOCUS_ADD_REPO=false</pre>
+
+<p>The package then leaves your repository list alone. If BitFocus is already installed, set the line and delete
+<code>/etc/apt/sources.list.d/bitfocus.list</code> or <code>/etc/yum.repos.d/bitfocus.repo</code>; upgrades won't
+put it back. Without the repository, you update by downloading and installing the new <code>.deb</code> or
+<code>.rpm</code> yourself.</p>
+
+<h2>Uninstalling</h2>
+
+<p>Removing BitFocus also removes the repository and key it added.</p>
+</body>
+</html>
