@@ -1,18 +1,18 @@
 {
   "format": 1,
   "linux": {
-    "latest": "2026.12.65",
+    "latest": "2026.12.66",
     "minimum": "2026.12.23",
     "url": "https://bitfocus.app/help/update.html"
   },
   "macos": {
-    "latest": "2026.12.65",
+    "latest": "2026.12.66",
     "minimum": "2026.12.23",
-    "url": "https://bitfocus.app/downloads/bitfocus-2026.12.65-macos-arm64.tar.gz"
+    "url": "https://bitfocus.app/downloads/bitfocus-2026.12.66-macos-arm64.tar.gz"
   },
   "android": {
-    "latest": "2026.12.65",
+    "latest": "2026.12.66",
     "minimum": "2026.12.23",
-    "url": "https://bitfocus.app/downloads/bitfocus-2026.12.65.apk"
+    "url": "https://bitfocus.app/downloads/bitfocus-2026.12.66.apk"
   }
 }
